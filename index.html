@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포켓몬 1세대 도감 - 박호병</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>나의 포켓몬 도감</h1>
+            <span class="student-id">2021100056 박호병</span>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="포켓몬 이름을 입력하세요!">
+        </div>
+    </header>
+
+    <div id="loading" class="loading-text">포켓몬 데이터를 불러오는 중...</div>
+
+    <main id="pokedex-container">
+        </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <button id="top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">TOP</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
